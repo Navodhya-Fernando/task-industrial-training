@@ -1,0 +1,4 @@
+customer_id,age,monthly_spend,tenure_months,support_calls,plan,region
+9001,25,45.00,2,6,basic,north
+9002,52,120.50,60,0,premium,west
+9003,38,60.00,12,3,standard,east
